@@ -1,0 +1,14 @@
+[Simulation] Started
+[Keys] aina: Keys generated successfully
+[Email] Encryption failed: No public key found for aina@gmail.com
+[Debug] Verifying for target: 
+[Email] Encryption failed: No public key found for aina@gmail.com
+[Debug] Verifying for target: aina@gmail.com
+[Debug] Verifying for target: aina@gmail.com
+[Sign] Verification error: No public key found for aina@gmail.com
+[Sign] aina signed message (sig len=256, base64: giL+SueUZANrB5DWEWyfKYQbc+PZwk7YRPiwuzdtAi09KmLExM...)
+[Debug] Verifying for target: aina@gmail.com
+[Sign] Verification error: No public key found for aina@gmail.com
+[Keys] aina@gmail.com: Keys generated successfully
+[Debug] Verifying for target: aina@gmail.com
+[Sign] Verification against aina@gmail.com: ❌ Invalid

@@ -1,0 +1,12 @@
+[Simulation] Started
+[Keys] rehan: Keys generated successfully
+[Keys] sehar1: Keys generated successfully
+[VPN] Handshake failed: No public key found for sehar1@gmail.com
+[VPN] Handshake failed: No public key found for rehan@gmail.com
+[Keys] rehan@gmail.com: Keys generated successfully
+[Keys] sehar1@gmail.com: Keys generated successfully
+[VPN] Handshake from sehar1 to rehan@gmail.com: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[Email] Encrypted message from sehar1 to rehan@gmail.com -> (base64, length 256)
+[VPN] Receive failed: Decryption failed
+[Email] Decrypt failed: Decryption failed

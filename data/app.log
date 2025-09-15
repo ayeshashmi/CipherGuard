@@ -1,0 +1,290 @@
+[Simulation] Started
+[Auth] Signup: sehar@gmail.com -> Username exists
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Keys] sehar@gmail.com: Keys generated and saved
+[Email] Encryption failed: Recipient public key not found
+[Simulation] Started
+[Keys] sehar@gmail.com: Keys generated and saved
+[Email] Encryption failed: Recipient public key not found
+[Auth] Logged out
+[Auth] Signup: bob@gmail.com -> Username exists
+[Auth] Signin: bob@gmail.com -> Invalid credentials
+[Auth] Signin: saba@gmail.com -> User not found
+[Auth] Signup: saba@gmail.com -> Signup successful
+[Auth] Signin: saba@gmail.com -> Signin successful
+[Keys] saba@gmail.com: Keys generated and saved
+[Auth] Logged out
+[Simulation] Stopped
+[Simulation] Started
+[Auth] Signup: sehar@gmail.com -> Username exists
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Email] Encrypted message to saba@gmail.com -> (base64, length 256)
+[Auth] Logged out
+[Auth] Signup: saba@gmail.com -> Username exists
+[Auth] Signin: saba@gmail.com -> Invalid credentials
+[Simulation] Started
+[Auth] Signin: saba@gmail.com -> Invalid credentials
+[Auth] Signin: saba@gmail.com -> Invalid credentials
+[Auth] Signin: saba@gmail.com -> Signin successful
+[Simulation] Started
+[Email] Decrypted by saba@gmail.com: hello saba
+[Email] Decrypted by saba@gmail.com: hello saba
+[Email] Decrypted by saba@gmail.com: hello saba
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Auth] Logged out
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[VPN] Handshake from sehar@gmail.com to sehar@gmail.com: enc_key len=256, ct len=44
+[Simulation] Started
+[VPN] Peer sehar@gmail.com decrypted sample payload: This is a sample VPN payload
+[Auth] Logged out
+[Simulation] Stopped
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Auth] Logged out
+[Simulation] Stopped
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Keys] sehar@gmail.com: Keys generated and saved
+[Email] Encrypted message to sehar@gmail.com -> (base64, length 256)
+[Email] Decrypted by sehar@gmail.com: 
+[Email] Decrypted by sehar@gmail.com: 
+[VPN] Handshake from sehar@gmail.com to sehar@gmail.com: enc_key len=256, ct len=44
+[VPN] Peer sehar@gmail.com decrypted sample payload: This is a sample VPN payload
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Sign] sehar@gmail.com signed message (sig len=256)
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Simulation] Started
+[Simulation] Started
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Keys] sehar@gmail.com: Keys generated and saved
+[Keys] sehar@gmail.com: Keys generated and saved
+[Email] Encrypted message from sehar@gmail.com to sehar@gmail.com -> (base64, length 256)
+[Email] Decrypted by sehar@gmail.com: hi
+[VPN] Handshake from sehar@gmail.com to sehar@gmail.com: enc_key len=256, ct len=44
+[VPN] Peer sehar@gmail.com decrypted sample payload: This is a sample VPN payload
+[Sign] sehar@gmail.com signed message (sig len=256, base64: ovaTpxaNZwB5pj97fwnsJNLbL4gHzBOviRfeI1SoSN3RpQpuoV...)
+[Debug] Verifying for target: sehar@gmail.com
+[Sign] Verification against sehar@gmail.com: ✅ Verified
+[Simulation] Started
+[Auth] Signin: bob@gmail.com -> Signin failed: [Errno 2] No such file or directory: 'data\\users.txt'
+[Auth] Signup: bob@gmail.com -> Signup successful
+[Auth] Signin: bob@gmail.com -> Signin successful
+[Sign] Sign failed: No private key found for bob@gmail.com
+[Keys] bob@gmail.com: Keys generated successfully
+[Sign] bob@gmail.com signed message (sig len=256, base64: ZkQuj+L1ACDGMYrhVC6roSsZbR5hwWHvKnlNR++budbsuRrlVb...)
+[Debug] Verifying for target: sehar@gmail.com
+[Sign] Verification error: No public key found for sehar@gmail.com
+[Email] Encryption failed: No public key found for sehar@gmail.com
+[Keys] bob@gmail.com: Keys generated successfully
+[Email] Encryption failed: No public key found for sehar@gmail.com
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Auth] Signup: sehar@gmail.com -> Signup successful
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Keys] sehar@gmail.com: Keys generated successfully
+[Email] Encrypted message from sehar@gmail.com to bob@gmail.com -> (base64, length 256)
+[Auth] Logged out
+[Auth] Signin: bob@gmail.com -> Signin successful
+[Email] Decrypted by bob@gmail.com: how are you bob
+[VPN] Handshake from bob@gmail.com to sehar@gmail.com: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[VPN] Receive failed: Decryption failed
+[VPN] Receive failed: Decryption failed
+[VPN] Handshake from bob@gmail.com to bob@gmail.com: enc_key len=256, ct len=15
+[VPN] Peer bob@gmail.com decrypted sample payload: Sample VPN data
+[Debug] Verifying for target: bob@gmail.com
+[Sign] bob@gmail.com signed message (sig len=256, base64: twx6JAMoYg9UkQAF4h2Kl8xHA5NQo1A1MUXKvLbGwLFPg2BIOW...)
+[Debug] Verifying for target: bob@gmail.com
+[Sign] Verification against bob@gmail.com: ✅ Verified
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Auth] Signup: sehar@gmail.com -> Signup successful
+[Auth] Signin: sehar@gmail.com -> Signin successful
+[Simulation] Started
+[Auth] Signin: bob@gmail.com -> Signin successful
+[VPN] Handshake failed: No public key found for sehar
+[VPN] Handshake from bob@gmail.com to sehar@gmail.com: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[Email] Encrypted message from bob@gmail.com to sehar@gmail.com -> (base64, length 256)
+[VPN] Receive failed: Decryption failed
+[Email] Decrypt failed: Decryption failed
+[Keys] bob@gmail.com: Keys generated successfully
+[VPN] Receive failed: Decryption failed
+[Email] Decrypt failed: Decryption failed
+[Email] Encrypted message from bob@gmail.com to sehar@gmail.com -> (base64, length 256)
+[Email] Decrypt failed: Decryption failed
+[VPN] Handshake from bob@gmail.com to sehar@gmail.com: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[VPN] Receive failed: Decryption failed
+[Simulation] Started
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Auth] Signin: sehar@gmail.com -> Invalid credentials
+[Simulation] Started
+[Auth] Signin: Sehar@gmail.com -> Invalid credentials
+[Auth] Signup: Sehar@gmail.com -> Signup successful
+[Keys] Sehar@gmail.com: Keys generated successfully
+[Auth] Signin: Sehar@gmail.com -> Signin successful
+[Simulation] Started
+[Keys] rehan: Keys generated successfully
+[Keys] sehar1: Keys generated successfully
+[VPN] Handshake failed: No public key found for sehar1@gmail.com
+[VPN] Handshake failed: No public key found for rehan@gmail.com
+[Keys] rehan@gmail.com: Keys generated successfully
+[Keys] sehar1@gmail.com: Keys generated successfully
+[VPN] Handshake from sehar1 to rehan@gmail.com: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[Email] Encrypted message from sehar1 to rehan@gmail.com -> (base64, length 256)
+[VPN] Receive failed: Decryption failed
+[Email] Decrypt failed: Decryption failed
+[VPN] Receive failed: Decryption failed
+[Simulation] Started
+[Sign] sehar1 signed message (sig len=256, base64: HwQbp6bJj1gMay4+ViS2eMO9l9okFC5BCFEz/TXN5SPxVCWPhZ...)
+[Debug] Verifying for target: 
+[Debug] Verifying for target: rehan@gmail.com
+[Sign] Verification against rehan@gmail.com: ❌ Invalid
+[Keys] rehan@gmail.com: Keys generated successfully
+[Debug] Verifying for target: rehan@gmail.com
+[Sign] Verification against rehan@gmail.com: ❌ Invalid
+[Debug] Verifying for target: sehar1@gmail.com
+[Sign] Verification against sehar1@gmail.com: ❌ Invalid
+[Simulation] Started
+[Keys] aina: Keys generated successfully
+[Simulation] Started
+[Keys] aina: Keys generated successfully
+[Simulation] Started
+[Keys] aina: Keys generated successfully
+[Email] Encryption failed: No public key found for aina@gmail.com
+[Debug] Verifying for target: 
+[Email] Encryption failed: No public key found for aina@gmail.com
+[Debug] Verifying for target: aina@gmail.com
+[Debug] Verifying for target: aina@gmail.com
+[Sign] Verification error: No public key found for aina@gmail.com
+[Sign] aina signed message (sig len=256, base64: giL+SueUZANrB5DWEWyfKYQbc+PZwk7YRPiwuzdtAi09KmLExM...)
+[Debug] Verifying for target: aina@gmail.com
+[Sign] Verification error: No public key found for aina@gmail.com
+[Keys] aina@gmail.com: Keys generated successfully
+[Debug] Verifying for target: aina@gmail.com
+[Sign] Verification against aina@gmail.com: ❌ Invalid
+[Simulation] Started
+[Sign] aina signed message (sig len=256, base64: Ow4ac5XPXzrtGBUD3i2dMG7d7fWkbdK7/7h0uKOCLpD8PZC17x...)
+[Debug] Verifying for target: sehar@gmail.com
+[Sign] Verification against sehar@gmail.com: ❌ Invalid
+[Keys] sehar@gmail.com: Keys generated successfully
+[Debug] Verifying for target: sehar@gmail.com
+[Sign] Verification against sehar@gmail.com: ❌ Invalid
+[Keys] amal: Keys generated successfully
+[Simulation] Started
+[Email] Encrypted message from sehar1 to aina -> (base64, length 256)
+[Email] Decrypt failed: Decryption failed
+[Email] Decrypted by aina: hi
+[VPN] Handshake from aina to sehar1: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[Email] Decrypted by aina: hi
+[VPN] Receive failed: Decryption failed
+[VPN] Handshake from aina to sehar1: enc_key len=256, ct len=15
+[Email] Decrypted by aina: hi
+[VPN] Receive failed: Decryption failed
+[Email] Encrypted message from aina to sehar1 -> (base64, length 256)
+[Simulation] Started
+[Email] Encrypted message from aina to sehar1 -> (base64, length 256)
+[Email] Decrypted by sehar1: hi sehar
+[Simulation] Started
+[Email] Encrypted message from sehar1 to aina -> (base64, length 256)
+[Simulation] Started
+[Email] Encrypted message from sehar1 to aina -> (base64, length 256)
+[Simulation] Started
+[Simulation] Started
+[Email] Encrypted message from aina to sehar1 -> (base64, length 256)
+[Simulation] Started
+[Email] Encrypted message from aina to sehar1 -> (base64, length 256)
+[Keys] sehar1: Keys generated successfully
+[Email] Decrypt failed: Decryption failed
+[Simulation] Started
+[Email] Encrypted message from sehar1 to aina -> (base64, length 256)
+[Email] Decrypted by aina: hi
+[Simulation] Started
+[Email] Encrypted message from sehar1 to aina -> (base64, length 256)
+[Email] Decrypted by aina: hello
+[Sign] aina signed message (sig len=256, base64: dFPEUMZMJQTyvd0bUQxZBjTdgFB7lQ2x3K1m7q6ImHY0E9bpjv...)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Keys] sehar1: Keys generated successfully
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Sign] aina signed message (sig len=256, base64: fm5gxVaBPZY5+lVzg83JqAn52O0ew2UoZGaU3PCDBm3KxTWHfd...)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[VPN] Handshake from aina to sehar1: enc_key len=256, ct len=15
+[VPN] Receive failed: Decryption failed
+[Keys] aina: Keys generated successfully
+[Sign] aina signed message (sig len=256, base64: bDt/HrI9uwekPo7w2wdCcS7IpEvujjgo+uj8yxrHdq3hPt0z/9...)
+[Email] Decrypt failed: Decryption failed
+[Email] Encrypted message from aina to sehar1 -> (base64, length 256)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Sign] aina signed message (sig len=256, base64: QjdsMWm0W9SR/ZKZr6aooFO0U24nM6LgLhYm2Gi4XWMksiyusj...)
+[Email] Decrypt failed: Decryption failed
+[Email] Encrypted message from aina to sehar1 -> (base64, length 256)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Simulation] Started
+[Debug] Verifying for target: 
+[VPN] Handshake from sehar1 to aina: enc_key len=256, ct len=15
+[VPN] Peer aina decrypted sample payload: Sample VPN data
+[Simulation] Started
+[Simulation] Started
+[VPN] Handshake from sehar1 to aina: enc_key len=256, ct len=15
+[VPN] Peer aina decrypted sample payload: Sample VPN data
+[Sign] aina signed message (sig len=256, base64: E+nQtgDC80qWOwmk2eWqiCTymSE/OnbJzVN6XAsRaZSNS2UVv/...)
+[Keys] sehar1: Keys generated successfully
+[Sign] aina signed message (sig len=256, base64: JgTiMcl8jWLat4GlIJAC0usFDphO0Td+mCjp8DHsG9my3KCD0p...)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ✅ Verified
+[Keys] aina: Keys generated successfully
+[Sign] sehar1 signed message (sig len=256, base64: bdOphMCnQ6enIXFQGz8tUHoOx2WRyCCFhjCzKxWvkFhKgRdOx2...)
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ❌ Invalid
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ❌ Invalid
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ❌ Invalid
+[Keys] aina: Keys generated successfully
+[Sign] sehar1 signed message (sig len=256, base64: kfZ/Wxsv0ZNH4R4e4NqOyXQweNh9jYOxu8MdFye+RW+wVrpgI1...)
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ❌ Invalid
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ❌ Invalid
+[Sign] aina signed message (sig len=256, base64: Is1MLtxmoLN4l1X9ww2NFYwGWIbSbhXaUeIBOL17Grsbp0fjH/...)
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ✅ Verified
+[Keys] sehar1: Keys generated successfully
+[Sign] aina signed message (sig len=256, base64: Teb1q7dqI+LPqDtLDJGVAyfekF8WD60JvKSTL1SQHxBQcy6lfE...)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ❌ Invalid
+[Sign] sehar1 signed message (sig len=256, base64: GGrkUN/Ksm+IlqlNWdYbnNSq0zW/5gFYi14I7YZ75KccIjZ2Yf...)
+[Debug] Verifying for target: sehar1
+[Sign] Verification against sehar1: ✅ Verified
+[Keys] aina: Keys generated successfully
+[Sign] sehar1 signed message (sig len=256, base64: e4Scgt2jOsL1YaNr4+YSyBUEH1Wuru/KDrE+jhhTg3ZiEA3v2P...)
+[Sign] aina signed message (sig len=256, base64: CEGDn/tzPxNi+s2e63ArJmAmINlvPDAfDMDzJumTBRucu/0okd...)
+[Debug] Verifying for target: aina
+[Sign] Verification against aina: ✅ Verified
